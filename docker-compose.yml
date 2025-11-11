@@ -1,0 +1,27 @@
+services:
+  backend:
+    depends_on:
+      - db
+    restart: 'on-failure'
+    build: .
+    container_name: backend_container
+    env_file:
+    - .app_env
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./:/app
+    
+  
+  db:
+    image: postgres:17
+    restart: always
+    container_name: db_container
+    env_file:
+    - .db_env
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+
+
+volumes:
+  postgres_data:

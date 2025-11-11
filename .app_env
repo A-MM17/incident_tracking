@@ -1,0 +1,5 @@
+APPDB=app_db
+APPDBUSER=app_db_user
+APPDBPASS=securepassword
+APPDBHOST=db
+APPDBPORT=5432

@@ -1,0 +1,3 @@
+POSTGRES_PASSWORD=securepassword
+POSTGRES_USER=app_db_user
+POSTGRES_DB=app_db
